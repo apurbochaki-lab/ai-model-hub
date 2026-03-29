@@ -17,6 +17,15 @@ const Cart = ({ carts, setCarts }) => {
     // Syntax : array.reduce((accumulator, currentValue) => {logic}, initialValue)
     const totalPrice = carts.reduce((total, item) => total + item.price, 0);
 
+    const handlePayment = () => {
+        if (carts.length === 0) {
+            toast.error("Add products to cart first!")
+            return;
+        }
+        setCarts([])
+        toast.success("All are listed for order!")
+    }
+
     return (
         <div className='max-w-[1200px] mx-auto'>
             <h2 className='text-3xl font-bold'>Your Cart:</h2>
@@ -35,7 +44,7 @@ const Cart = ({ carts, setCarts }) => {
                                         </div>
                                         <div className='space-y-2'>
                                             <h2 className='text-2xl font-bold'>{cart.title}</h2>
-                                            <p className='md:w-120'>{cart.description}</p>
+                                            <p className='w-120'>{cart.description}</p>
                                         </div>
                                     </div>
 
@@ -49,8 +58,6 @@ const Cart = ({ carts, setCarts }) => {
                         }
                     </div>
             }
-
-
             <div className='mt-15 bg-black text-white text-3xl font-bold p-5 m-5 rounded-xl flex justify-between items-center py-7'>
                 <h2>Total</h2>
                 <h2 className='text-orange-500'>${totalPrice}</h2>
@@ -59,7 +66,7 @@ const Cart = ({ carts, setCarts }) => {
             <div className='flex justify-center py-5 mb-10'>
                 <button
                     className="btn w-[500px] bg-[#FB2C36] text-white text-2xl py-7 rounded-xl"
-                    onClick={() => { setCarts([]); toast("All are listed for order!") }}
+                    onClick={handlePayment}
                 >Proceed to Checkout
                 </button>
             </div>
