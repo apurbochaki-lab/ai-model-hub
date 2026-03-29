@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "ChatGPT",
+    "description": "Advanced AI chatbot for writing, coding, and problem-solving.\nMultimodal capabilities with text, image, and voice.",
+    "price": 20,
+    "image": "https://img.icons8.com/?size=100&id=fO5yVwARGUEB&format=png&color=000000",
+    "status": "popular"
+  },
+  {
+    "id": 2,
+    "title": "DeepSeek",
+    "description": "Powerful open-weight AI model focused on reasoning and coding.\nKnown for cost efficiency and strong performance.",
+    "price": 0,
+    "image": "https://img.icons8.com/?size=100&id=YWOidjGxCpFW&format=png&color=000000",
+    "status": "most-wanted"
+  },
+  {
+    "id": 3,
+    "title": "Grok",
+    "description": "AI chatbot by xAI with real-time data from X (Twitter).\nDesigned for up-to-date answers and conversations.",
+    "price": 16,
+    "image": "https://img.icons8.com/?size=100&id=SvMVhUPAeXkz&format=png&color=000000",
+    "status": "popular"
+  },
+  {
+    "id": 4,
+    "title": "Microsoft Copilot",
+    "description": "AI assistant integrated with Microsoft tools like Word and Excel.\nBoosts productivity with smart automation.",
+    "price": 20,
+    "image": "https://img.icons8.com/?size=100&id=1c8k5qWX49Yf&format=png&color=000000",
+    "status": "favourite"
+  },
+  {
+    "id": 5,
+    "title": "Google Gemini",
+    "description": "Google's multimodal AI model for text, images, and code.\nDeep integration with Google ecosystem.",
+    "price": 0,
+    "image": "https://img.icons8.com/?size=100&id=POBc2SrrhhnF&format=png&color=000000",
+    "status": "popular"
+  },
+  {
+    "id": 6,
+    "title": "Claude",
+    "description": "AI assistant by Anthropic focused on safety and reasoning.\nGreat for long documents and deep thinking.",
+    "price": 20,
+    "image": "https://img.icons8.com/?size=100&id=kDfpmWz6OSCQ&format=png&color=000000",
+    "status": "favourite"
+  },
+  {
+    "id": 7,
+    "title": "Perplexity AI",
+    "description": "AI-powered search engine with real-time web results.\nCombines chatbot + Google-like search experience.",
+    "price": 0,
+    "image": "https://img.icons8.com/?size=100&id=5WrDC03cg9ua&format=png&color=000000",
+    "status": "most-wanted"
+  },
+  {
+    "id": 8,
+    "title": "Midjourney",
+    "description": "AI tool for generating high-quality artistic images.\nPopular among designers and creators.",
+    "price": 10,
+    "image": "https://img.icons8.com/?size=100&id=PBeVLDM6af80&format=png&color=000000",
+    "status": "popular"
+  },
+  {
+    "id": 9,
+    "title": "Stable Diffusion",
+    "description": "Open-source AI for generating images from text.\nRuns locally and highly customizable.",
+    "price": 0,
+    "image": "https://img.icons8.com/?size=100&id=m9S16BYXctJR&format=png&color=000000",
+    "status": "favourite"
+  },
+  {
+    "id": 10,
+    "title": "Runway ML",
+    "description": "AI video generation and editing platform.\nSupports text-to-video and creative workflows.",
+    "price": 15,
+    "image": "https://img.icons8.com/?size=100&id=VdBPEE1Mu9I0&format=png&color=000000",
+    "status": "most-wanted"
+  }
+]
